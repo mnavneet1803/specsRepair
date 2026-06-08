@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none">
+  <rect width="800" height="600" fill="#EFF6FF"/>
+  <rect x="40" y="40" width="720" height="520" rx="16" fill="#DBEAFE"/>
+  <path d="M160 300 L240 260 L560 260 L640 300 L640 340 L560 380 L240 380 L160 340 Z" fill="#1E293B" stroke="#0F172A" stroke-width="8" stroke-linejoin="round"/>
+  <path d="M160 300 L80 340" stroke="#0F172A" stroke-width="8" stroke-linecap="round"/>
+  <path d="M640 300 L720 340" stroke="#0F172A" stroke-width="8" stroke-linecap="round"/>
+  <path d="M700 328 L740 340 L700 352" stroke="#16A34A" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="400" y="480" text-anchor="middle" fill="#1E40AF" font-family="system-ui,sans-serif" font-size="28" font-weight="600">Sunglasses  After</text>
+</svg>

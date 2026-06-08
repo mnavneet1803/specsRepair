@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none">
+  <rect width="800" height="600" fill="#E8ECF0"/>
+  <rect x="40" y="40" width="720" height="520" rx="16" fill="#D1D9E0"/>
+  <path d="M160 300 L240 260 L560 260 L640 300 L640 340 L560 380 L240 380 L160 340 Z" stroke="#334155" stroke-width="10" stroke-linejoin="round"/>
+  <path d="M160 300 L80 340" stroke="#334155" stroke-width="8" stroke-linecap="round"/>
+  <path d="M640 300 L720 260" stroke="#DC2626" stroke-width="8" stroke-linecap="round" stroke-dasharray="12 8"/>
+  <line x1="720" y1="260" x2="740" y2="300" stroke="#DC2626" stroke-width="6" stroke-linecap="round"/>
+  <text x="400" y="480" text-anchor="middle" fill="#475569" font-family="system-ui,sans-serif" font-size="28" font-weight="600">Sunglasses  Before</text>
+</svg>

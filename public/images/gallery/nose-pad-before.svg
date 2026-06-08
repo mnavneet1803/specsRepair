@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none">
+  <rect width="800" height="600" fill="#E8ECF0"/>
+  <rect x="40" y="40" width="720" height="520" rx="16" fill="#D1D9E0"/>
+  <path d="M180 320c0-40 32-72 72-72s72 32 72 72" stroke="#64748B" stroke-width="12" stroke-linecap="round"/>
+  <path d="M476 320c0-40 32-72 72-72s72 32 72 72" stroke="#64748B" stroke-width="12" stroke-linecap="round"/>
+  <path d="M324 320h152" stroke="#64748B" stroke-width="10" stroke-linecap="round"/>
+  <ellipse cx="340" cy="318" rx="18" ry="10" fill="#94A3B8"/>
+  <ellipse cx="460" cy="318" rx="18" ry="10" fill="#94A3B8"/>
+  <text x="400" y="480" text-anchor="middle" fill="#475569" font-family="system-ui,sans-serif" font-size="28" font-weight="600">Nose Pads  Before</text>
+</svg>
